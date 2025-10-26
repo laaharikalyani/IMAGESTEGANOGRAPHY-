@@ -1,2 +1,3 @@
 # IMAGESTEGANOGRAPHY-
 IMAGE STEGANOGRAPHY IS A PYTHON BASED PROJECT IN CYBERSECURITY DOMAIN OF CONCEPT  STEGANOGRAPHY 
+ This project presents a secure and user-friendly system for confidential data transmission using image steganography. By embedding sensitive text within images, the system ensures discreet and protected communication. A Streamlit-based web interface enables users to upload images and input confidential text, simplifying the encryption and embedding process. To enhance security, a robust key-generation mechanism is implemented, which splits the decryption key into two parts. One part is embedded within the image, while the other is transmitted securely via SMS using the Twilio API.
